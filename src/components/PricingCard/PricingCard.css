@@ -1,0 +1,32 @@
+.card{
+    border: 1px solid #eee;
+    color:  #eee;
+    padding: 16px;
+    text-align: center;
+}
+.card:hover{
+    background-color: #141414;
+}
+.card h3{
+    font-size:22.4px ;
+    padding: 16px;
+}
+.card p{
+    padding-block: 10px;
+}
+.card .bar{
+    border-bottom: 1px solid #eee;
+    width: 10%;
+    display: block;
+    margin:24px auto;
+}
+.card .price{
+    font-size: 64px;
+    font-weight: 600;
+    padding-block: 16px;
+}
+.card .btn{
+    width: 80%;
+    display: block;
+    margin: 32px auto;
+}

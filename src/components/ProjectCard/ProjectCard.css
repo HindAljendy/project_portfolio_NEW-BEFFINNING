@@ -1,0 +1,26 @@
+.project-card {
+    background-color: rgba(19, 19, 19, 0.8);
+    padding-block:19.2px ;
+    padding-inline: 16px ;
+    color: #eee;
+}
+.project-card img {
+    width: 100%;
+}
+.project-card h2 {
+    padding-block: 16px;
+}
+.project-card p {
+    padding-bottom: 16px;
+    font-size: 17.6px;
+    text-align: justify;
+}
+.project-card .buttons-project {
+    padding-block: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+.project-card .buttons-project .btn{
+    padding-block: 8px;
+    padding-inline: 16px;
+}

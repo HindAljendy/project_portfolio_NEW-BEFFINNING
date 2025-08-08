@@ -1,0 +1,26 @@
+.all-pricing-cards{
+    width: 100%;
+    background-color: #000;
+    padding: 96px 16px;
+}
+.all-pricing-cards .cards-container{
+    max-width: 85%;
+    margin: 0 auto;
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 40px;
+}
+
+@media screen and (max-width:1040px) {
+    .all-pricing-cards .cards-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+}
+@media screen and (max-width:640px) {
+    .all-pricing-cards .cards-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+}

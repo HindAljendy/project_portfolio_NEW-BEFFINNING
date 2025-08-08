@@ -1,0 +1,31 @@
+.all-projects-cards{
+    width: 100%;
+    background-color: #000;
+    padding: 50px 16px;
+}
+.all-projects-cards .projects-container{
+    max-width: 85%;
+    margin: 0 auto;
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 40px;
+}
+.title_section{
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    padding-block: 64px 32px;
+}
+@media screen and (max-width:1040px) {
+    .all-projects-cards .projects-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+}
+@media screen and (max-width:640px) {
+    .all-projects-cards .projects-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+}

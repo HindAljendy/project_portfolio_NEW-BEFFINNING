@@ -1,0 +1,65 @@
+.hero {
+    width: 100%;
+    height: 100%;
+}
+
+.hero .mask {
+    width: 100%;
+    height :100vh;
+    position: relative;
+}
+
+.hero .mask img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* overlay */
+.hero .mask:after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #000;
+    opacity: 0.8;
+}
+
+.hero .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero .content h1 {
+    font-size: 64px;
+    font-weight: 200;
+    text-transform: uppercase;
+}
+
+.hero .content p {
+    width: 100%;
+    font-size: 22.4px;
+    font-weight: 200;
+    text-transform: uppercase;
+}
+
+.hero .content .buttons {
+    margin-top: 16px;
+}
+
+.hero .content .buttons .btn {
+    margin-right: 5px;
+}
+
+@media screen and (max-width:640px) {
+    .hero .content h1 {
+        font-size: 48px;
+    }
+}
